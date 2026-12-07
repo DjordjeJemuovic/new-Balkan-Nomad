@@ -1,9 +1,9 @@
-import type { Metadata, Viewport } from "next";
-import { Geist_Mono, Noto_Sans } from "next/font/google";
-import "./globals.css";
-import BottomNavigation from "../src/components/bottom-navigation";
-import FeedbackSection from "../src/components/feedback-section";
-
+import type { Metadata, Viewport } from "next"
+import { Geist_Mono, Noto_Sans } from "next/font/google"
+import "./globals.css"
+import BottomNavigation from "../src/components/bottom-navigation"
+import FeedbackSection from "../src/components/feedback-section"
+import { Analytics } from "@vercel/analytics/next"
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -44,6 +44,7 @@ export default function RootLayout({
         {children}
         <FeedbackSection />
         <BottomNavigation />
+        <Analytics />
       </body>
     </html>
   );
